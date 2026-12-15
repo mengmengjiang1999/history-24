@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **170 / 81,713 页**，完成 0 / 241 册。累计校订 840 处，含自动校订。
+已逐页核对 **173 / 81,713 页**，完成 0 / 241 册。累计校订 842 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 168–170 页。核鲁隐公即位至叔带归周，记录方伯注及许田异说。
+最近一批为《史记》文件号 01001，PDF 第 171–173 页。删简体「书讳」误加的书名号，订正繁体顷王名号。
 
-下一页为《史记》文件号 01001 的 PDF 第 171 页。
+下一页为《史记》文件号 01001 的 PDF 第 174 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

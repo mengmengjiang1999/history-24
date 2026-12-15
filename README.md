@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **306 / 81,713 页**，完成 0 / 241 册。累计校订 918 处，含自动校订。
+已逐页核对 **309 / 81,713 页**，完成 0 / 241 册。累计校订 919 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 304–306 页。核德公至惠文王世系，订正简公七年断句。
+最近一批为《史记》文件号 01001，PDF 第 307–309 页。核秦君世系末段与孝明皇帝评秦开篇，订正“制作政令”。
 
-下一页为《史记》文件号 01001 的 PDF 第 307 页。
+下一页为《史记》文件号 01001 的 PDF 第 310 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **472 / 81,713 页**，完成 1 / 241 册。累计校订 1,022 处，含自动校订。
+已逐页核对 **474 / 81,713 页**，完成 1 / 241 册。累计校订 1,023 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 113–114 页。核武帝即位、议封禅及神君事，修复简体“蹏氏观”拆字。
+最近一批为《史记》文件号 01002，PDF 第 115–116 页。核神君、李少君及齐桓公铜器事，订如淳注一字。
 
-下一页为《史记》文件号 01002 的 PDF 第 115 页。
+下一页为《史记》文件号 01002 的 PDF 第 117 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

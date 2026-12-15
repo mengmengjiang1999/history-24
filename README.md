@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **456 / 81,713 页**，完成 1 / 241 册。累计校订 1,012 处，含自动校订。
+已逐页核对 **458 / 81,713 页**，完成 1 / 241 册。累计校订 1,012 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 97–98 页。核遗诏诸注、上尊号与昭德之舞，订应劭注并补“頓首”脱字。
+最近一批为《史记》文件号 01002，PDF 第 99–100 页。核庙乐诸注及太史公论赞，卷十《孝文本纪》核至卷末。
 
-下一页为《史记》文件号 01002 的 PDF 第 99 页。
+下一页为《史记》文件号 01002 的 PDF 第 101 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

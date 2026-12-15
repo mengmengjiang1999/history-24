@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **412 / 81,713 页**，完成 1 / 241 册。累计校订 978 处，含自动校订。
+已逐页核对 **414 / 81,713 页**，完成 1 / 241 册。累计校订 979 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 53–54 页。核守冢诏、吕后问相至惠帝即位，登记繁体疑脱。
+最近一批为《史记》文件号 01002，PDF 第 55–56 页。核完《高祖本纪》，订皇甫谧注长陵高度单位。
 
-下一页为《史记》文件号 01002 的 PDF 第 55 页。
+下一页为《史记》文件号 01002 的 PDF 第 57 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

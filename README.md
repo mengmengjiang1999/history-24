@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **356 / 81,713 页**，完成 0 / 241 册。累计校订 952 处，含自动校订。
+已逐页核对 **358 / 81,713 页**，完成 1 / 241 册。累计校订 952 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 354–356 页。核乌江至太史公论赞开头，订《皇览》引文及重瞳子。
+最近一批为《史记》文件号 01001，PDF 第 357–358 页。核完《项羽本纪》论赞及封底，第一册逐页核对结束。
 
-下一页为《史记》文件号 01001 的 PDF 第 357 页。
+下一页为《史记》文件号 01002 的 PDF 第 1 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

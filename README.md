@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **161 / 81,713 页**，完成 0 / 241 册。累计校订 836 处，含自动校订。
+已逐页核对 **164 / 81,713 页**，完成 0 / 241 册。累计校订 837 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 159–161 页。核厉王时期芮良夫、召公谏辞，订正唐固注「有溉曰沃」。
+最近一批为《史记》文件号 01001，PDF 第 162–164 页。核共和、宣王及三川震，订正幽王名宫湦。
 
-下一页为《史记》文件号 01001 的 PDF 第 162 页。
+下一页为《史记》文件号 01001 的 PDF 第 165 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

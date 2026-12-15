@@ -41,7 +41,7 @@
 - **`简体/` 简体分卷本**。取自 [sunjiaxin0609/history 的固定提交](https://github.com/sunjiaxin0609/history/tree/3b9e4a723d65cb4f13c8dcf33192325e321e7c94)，只收 01 至 24 的 Markdown 文件，保留原文件名，按书影校订。序跋随书保留。底本、整理者和授权范围未在上游明确标注，暂作内部检索与待校材料。对外发布前须单独核对来源与使用条件。
 - **`繁体/` 文渊阁四库全书转录**。取自 [Kanripo 漢籍リポジトリ及各书贡献者](https://github.com/kanripo)的 [正史类](https://github.com/kanripo/KR-Catalog/blob/master/KR/KR2a.txt) WYG 分支，已清理版面符号并按书影校订，沿用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。《史记》采用裴骃《史记集解》，《汉书》题作《前汉书》。上表最后一列链接到各书导入时的提交。
 
-[catalog.json](catalog.json) 记录版本和路径。简体文件的原位置为 `text_dir/原文件名`，文渊阁文件在对应仓库根目录。另一个版本缺卷时，保留缺口，不用其他来源改写原文件。
+[catalog.json](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/catalog.json) 记录版本和路径。简体文件的原位置为 `text_dir/原文件名`，文渊阁文件在对应仓库根目录。另一个版本缺卷时，保留缺口，不用其他来源改写原文件。
 
 ## 文渊阁本纯文本
 

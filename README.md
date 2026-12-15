@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **195 / 81,713 页**，完成 0 / 241 册。累计校订 854 处，含自动校订。
+已逐页核对 **198 / 81,713 页**，完成 0 / 241 册。累计校订 856 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 193–195 页。核蜚廉葬地、造父及非子受封，订正皇甫谧注「常祠之」。
+最近一批为《史记》文件号 01001，PDF 第 196–198 页。核秦仲至文公，订正繁体三族及怒特祠两条集解。
 
-下一页为《史记》文件号 01001 的 PDF 第 196 页。
+下一页为《史记》文件号 01001 的 PDF 第 199 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **370 / 81,713 页**，完成 1 / 241 册。累计校订 955 处，含自动校订。
+已逐页核对 **372 / 81,713 页**，完成 1 / 241 册。累计校订 957 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 11–12 页。核芒砀山泽注及陈胜起兵至沛公还守丰。
+最近一批为《史记》文件号 01002，PDF 第 13–14 页。核沛公攻丰，订泗川郡名及司马名私用区字。
 
-下一页为《史记》文件号 01002 的 PDF 第 13 页。
+下一页为《史记》文件号 01002 的 PDF 第 15 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

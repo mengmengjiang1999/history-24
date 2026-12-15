@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **448 / 81,713 页**，完成 1 / 241 册。累计校订 1,007 处，含自动校订。
+已逐页核对 **450 / 81,713 页**，完成 1 / 241 册。累计校订 1,009 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 89–90 页。核缇萦上书、除肉刑及田租，简体地名拆字整理为朝那。
+最近一批为《史记》文件号 01002，PDF 第 91–92 页。核祭祀诏、五德之议及玉杯事，订“先民後己”和应劭注错位。
 
-下一页为《史记》文件号 01002 的 PDF 第 91 页。
+下一页为《史记》文件号 01002 的 PDF 第 93 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **231 / 81,713 页**，完成 0 / 241 册。累计校订 883 处，含自动校订。
+已逐页核对 **234 / 81,713 页**，完成 0 / 241 册。累计校订 885 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 229–231 页。订正《晋地记》书名及“穰侯冉复相”断句。
+最近一批为《史记》文件号 01001，PDF 第 232–234 页。核昭襄王四十八至五十年及前段注文，订正徐广引《汲冢纪年》及父马生驹。
 
-下一页为《史记》文件号 01001 的 PDF 第 232 页。
+下一页为《史记》文件号 01001 的 PDF 第 235 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

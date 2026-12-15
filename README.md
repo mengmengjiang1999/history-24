@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **216 / 81,713 页**，完成 0 / 241 册。累计校订 866 处，含自动校订。
+已逐页核对 **219 / 81,713 页**，完成 0 / 241 册。累计校订 867 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 214–216 页。核共公至悼公，订正夹河而盟的秦桓公国别。
+最近一批为《史记》文件号 01001，PDF 第 217–219 页。核厉共公至献公卒，据《周礼》引文及正文复原简体“黼黻”。
 
-下一页为《史记》文件号 01001 的 PDF 第 217 页。
+下一页为《史记》文件号 01001 的 PDF 第 220 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

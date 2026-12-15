@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **225 / 81,713 页**，完成 0 / 241 册。累计校订 875 处，含自动校订。
+已逐页核对 **228 / 81,713 页**，完成 0 / 241 册。累计校订 881 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 223–225 页。核商君爵制及惠文君纪事，订正三处爵禄注文并复原樗里疾姓名。
+最近一批为《史记》文件号 01001，PDF 第 226–228 页。复原樗里疾、樗里子拆字，订正繁体芈戎及薛文姓名。
 
-下一页为《史记》文件号 01001 的 PDF 第 226 页。
+下一页为《史记》文件号 01001 的 PDF 第 229 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

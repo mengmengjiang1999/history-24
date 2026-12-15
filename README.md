@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **390 / 81,713 页**，完成 1 / 241 册。累计校订 964 处，含自动校订。
+已逐页核对 **392 / 81,713 页**，完成 1 / 241 册。累计校订 966 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 31–32 页。核汉二年置郡至田荣败亡，订两处句读，保留祖、袒异文。
+最近一批为《史记》文件号 01002，PDF 第 33–34 页。核彭城之战至荥阳筑甬道，订繁体两处睢水。
 
-下一页为《史记》文件号 01002 的 PDF 第 33 页。
+下一页为《史记》文件号 01002 的 PDF 第 35 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

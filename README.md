@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **149 / 81,713 页**，完成 0 / 241 册。累计校订 828 处，含自动校订。
+已逐页核对 **152 / 81,713 页**，完成 0 / 241 册。累计校订 828 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 147–149 页。核周公问武王不寐至成王立，补「曷」、删重「王」，订正三处「有」。
+最近一批为《史记》文件号 01001，PDF 第 150–152 页。核武王崩年诸注、周公摄政及成康至穆王即位。
 
-下一页为《史记》文件号 01001 的 PDF 第 150 页。
+下一页为《史记》文件号 01001 的 PDF 第 153 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

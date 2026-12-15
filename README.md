@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **434 / 81,713 页**，完成 1 / 241 册。累计校订 997 处，含自动校订。
+已逐页核对 **436 / 81,713 页**，完成 1 / 241 册。累计校订 998 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 75–76 页。核《孝文本纪》开篇至宋昌先驰长安。
+最近一批为《史记》文件号 01002，PDF 第 77–78 页。核渭桥迎代王至即位，补如淳注吕嬃名。
 
-下一页为《史记》文件号 01002 的 PDF 第 77 页。
+下一页为《史记》文件号 01002 的 PDF 第 79 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

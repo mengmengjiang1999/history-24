@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **482 / 81,713 页**，完成 1 / 241 册。累计校订 1,026 处，含自动校订。
+已逐页核对 **484 / 81,713 页**，完成 1 / 241 册。累计校订 1,028 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 123–124 页。核元狩、汾阴后土祠及栾大言方，补“見安期”脱字。
+最近一批为《史记》文件号 01002，PDF 第 125–126 页。核栾大受封及汾阴得鼎，订诏书“間者”和地理志注“有”。
 
-下一页为《史记》文件号 01002 的 PDF 第 125 页。
+下一页为《史记》文件号 01002 的 PDF 第 127 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

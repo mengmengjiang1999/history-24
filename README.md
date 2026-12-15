@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **420 / 81,713 页**，完成 1 / 241 册。累计校订 984 处，含自动校订。
+已逐页核对 **422 / 81,713 页**，完成 1 / 241 册。累计校订 985 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 61–62 页。核惠帝崩至太后称制，订张辟强语“帝毋壮子”。
+最近一批为《史记》文件号 01002，PDF 第 63–64 页。核诸吕受封至少帝自述，补繁体临光侯吕嬃姓名。
 
-下一页为《史记》文件号 01002 的 PDF 第 63 页。
+下一页为《史记》文件号 01002 的 PDF 第 65 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

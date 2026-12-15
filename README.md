@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **74 / 81,713 页**，完成 0 / 241 册。累计校订 792 处，含自动校订。
+已逐页核对 **76 / 81,713 页**，完成 0 / 241 册。累计校订 793 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 73–74 页。核对沇州余注、青州及徐州正文，记录潍淄异文。
+最近一批为《史记》文件号 01001，PDF 第 75–76 页。核徐州注文和扬州正文，订正阳鸟注文。
 
-下一页为《史记》文件号 01001 的 PDF 第 75 页。
+下一页为《史记》文件号 01001 的 PDF 第 77 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

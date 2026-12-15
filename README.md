@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **207 / 81,713 页**，完成 0 / 241 册。累计校订 862 处，含自动校订。
+已逐页核对 **210 / 81,713 页**，完成 0 / 241 册。累计校订 863 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 205–207 页。核葵丘会盟至秦灭梁芮，订正韩地之战马騺及两处引语标点。
+最近一批为《史记》文件号 01001，PDF 第 208–210 页。核重耳返晋至由余使秦，订正城濮之战“助楚”为“敗楚”。
 
-下一页为《史记》文件号 01001 的 PDF 第 208 页。
+下一页为《史记》文件号 01001 的 PDF 第 211 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

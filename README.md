@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **337 / 81,713 页**，完成 0 / 241 册。累计校订 932 处，含自动校订。
+已逐页核对 **339 / 81,713 页**，完成 0 / 241 册。累计校订 935 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 336–337 页。核分封段第九至三十注，保留临菑地名异文。
+最近一批为《史记》文件号 01001，PDF 第 338–339 页。核迁义帝至汉入彭城，订三处，登记繁体田荣败亡段疑脱。
 
-下一页为《史记》文件号 01001 的 PDF 第 338 页。
+下一页为《史记》文件号 01001 的 PDF 第 340 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -1,5 +1,17 @@
 # 二十四史
 
+<!-- review:start -->
+## 校对进度
+
+已逐页核对 **50 / 81,713 页**，完成 0 / 241 册。累计校订 786 处，含自动校订。
+
+最近一批为《史记》文件号 01001，PDF 第 41–50 页。核对舜摄政至负夏一段，订正两处《集解》注文。
+
+下一页为《史记》文件号 01001 的 PDF 第 51 页。
+
+[逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
+<!-- review:end -->
+
 每部书只存放简体和繁体两套正文。繁体沿用文渊阁本，和简体本有版本差异。[校订记录、进度与引文依据](https://github.com/mengmengjiang1999/lean-cn-history/tree/main/evidence)由主项目保存。
 
 ## 转录目录

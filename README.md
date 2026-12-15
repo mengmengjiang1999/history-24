@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **291 / 81,713 页**，完成 0 / 241 册。累计校订 907 处，含自动校订。
+已逐页核对 **294 / 81,713 页**，完成 0 / 241 册。累计校订 910 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 289–291 页。核二世与群臣议政、钜鹿战事及指鹿为马，记录异文。
+最近一批为《史记》文件号 01001，PDF 第 292–294 页。核望夷宫至贾生论秦开篇，订正阎乐之母、薛综署名及咸阳宫室。
 
-下一页为《史记》文件号 01001 的 PDF 第 292 页。
+下一页为《史记》文件号 01001 的 PDF 第 295 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

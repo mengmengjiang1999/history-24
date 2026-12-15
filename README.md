@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **396 / 81,713 页**，完成 1 / 241 册。累计校订 971 处，含自动校订。
+已逐页核对 **398 / 81,713 页**，完成 1 / 241 册。累计校订 972 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 37–38 页。核韩信破齐、曹咎兵败至广武对话，订两处睢阳。
+最近一批为《史记》文件号 01002，PDF 第 39–40 页。核鸿沟议和至垓下初战，订齐王信三字次序。
 
-下一页为《史记》文件号 01002 的 PDF 第 39 页。
+下一页为《史记》文件号 01002 的 PDF 第 41 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

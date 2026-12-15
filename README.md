@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **462 / 81,713 页**，完成 1 / 241 册。累计校订 1,014 处，含自动校订。
+已逐页核对 **464 / 81,713 页**，完成 1 / 241 册。累计校订 1,016 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 103–104 页。核七国诸注、景帝四年封王及复置津关，订皇子徹名。
+最近一批为《史记》文件号 01002，PDF 第 105–106 页。核景帝五年至中二年，补长公主称谓并订临江王事断句。
 
-下一页为《史记》文件号 01002 的 PDF 第 105 页。
+下一页为《史记》文件号 01002 的 PDF 第 107 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

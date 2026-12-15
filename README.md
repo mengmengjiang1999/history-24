@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **189 / 81,713 页**，完成 0 / 241 册。累计校订 853 处，含自动校订。
+已逐页核对 **192 / 81,713 页**，完成 0 / 241 册。累计校订 853 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 186–189 页。《周本纪》核至篇末，简体地名占位符据《汉书》对读作惮狐，订正繁体两处。
+最近一批为《史记》文件号 01001，PDF 第 190–192 页。核卷间空白页及《秦本纪》篇首至蜚廉石棺铭。
 
-下一页为《史记》文件号 01001 的 PDF 第 190 页。
+下一页为《史记》文件号 01001 的 PDF 第 193 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

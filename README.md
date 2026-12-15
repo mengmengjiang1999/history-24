@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **329 / 81,713 页**，完成 0 / 241 册。累计校订 926 处，含自动校订。
+已逐页核对 **331 / 81,713 页**，完成 0 / 241 册。累计校订 928 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 328–329 页。核洹水之盟至项伯夜访，订正徐广注纪月错位。
+最近一批为《史记》文件号 01001，PDF 第 330–331 页。核项伯说项王至樊哙随沛公出，补简体两处引语标点。
 
-下一页为《史记》文件号 01001 的 PDF 第 330 页。
+下一页为《史记》文件号 01001 的 PDF 第 332 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

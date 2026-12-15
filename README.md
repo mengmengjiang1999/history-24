@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **285 / 81,713 页**，完成 0 / 241 册。累计校订 907 处，含自动校订。
+已逐页核对 **288 / 81,713 页**，完成 0 / 241 册。累计校订 907 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 283–285 页。核始皇葬事、二世庙议及东巡刻辞，订正“己藏”为“已藏”。
+最近一批为《史记》文件号 01001，PDF 第 286–288 页。核二世还咸阳、张楚起事及章邯出兵，保留原文。
 
-下一页为《史记》文件号 01001 的 PDF 第 286 页。
+下一页为《史记》文件号 01001 的 PDF 第 289 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

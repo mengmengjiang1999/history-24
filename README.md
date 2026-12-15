@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **416 / 81,713 页**，完成 1 / 241 册。累计校订 982 处，含自动校订。
+已逐页核对 **418 / 81,713 页**，完成 1 / 241 册。累计校订 983 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 57–58 页。核《吕太后本纪》开篇及高祖八子，订秩禄令、毋字和重文。
+最近一批为《史记》文件号 01002，PDF 第 59–60 页。核赵王如意及齐王献城阳郡，订齐内史言辞中的有字。
 
-下一页为《史记》文件号 01002 的 PDF 第 59 页。
+下一页为《史记》文件号 01002 的 PDF 第 61 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

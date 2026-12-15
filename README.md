@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **430 / 81,713 页**，完成 1 / 241 册。累计校订 995 处，含自动校订。
+已逐页核对 **432 / 81,713 页**，完成 1 / 241 册。累计校订 997 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 71–72 页。核吕禄交印至群臣议立，订繁体四处。
+最近一批为《史记》文件号 01002，PDF 第 73–74 页。核完《吕太后本纪》，订大臣及滕公答语标点。
 
-下一页为《史记》文件号 01002 的 PDF 第 73 页。
+下一页为《史记》文件号 01002 的 PDF 第 75 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **466 / 81,713 页**，完成 1 / 241 册。累计校订 1,017 处，含自动校订。
+已逐页核对 **468 / 81,713 页**，完成 1 / 241 册。累计校订 1,021 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 107–108 页。核景帝中三年至中六年，订《西京故事》所引德阳宫名。
+最近一批为《史记》文件号 01002，PDF 第 109–110 页。核景帝后元年至崩后封侯，补官名、雷字并订马舂与大旱。
 
-下一页为《史记》文件号 01002 的 PDF 第 109 页。
+下一页为《史记》文件号 01002 的 PDF 第 111 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

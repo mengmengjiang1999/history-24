@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **424 / 81,713 页**，完成 1 / 241 册。累计校订 988 处，含自动校订。
+已逐页核对 **426 / 81,713 页**，完成 1 / 241 册。累计校订 989 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 65–66 页。核少帝被废至吕禄受封，补两处顿首及吕嬃姓名。
+最近一批为《史记》文件号 01002，PDF 第 67–68 页。核高后病崩至齐王发兵，订如淳注“有”字。
 
-下一页为《史记》文件号 01002 的 PDF 第 67 页。
+下一页为《史记》文件号 01002 的 PDF 第 69 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **297 / 81,713 页**，完成 0 / 241 册。累计校订 912 处，含自动校订。
+已逐页核对 **300 / 81,713 页**，完成 0 / 241 册。累计校订 914 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 295–297 页。核贾生论秦至庄襄王，订正“足己”及张晏“結囊”注。
+最近一批为《史记》文件号 01001，PDF 第 298–300 页。核贾生论秦至“攻守之势异也”，订正如淳注及《汉书音义》。
 
-下一页为《史记》文件号 01001 的 PDF 第 298 页。
+下一页为《史记》文件号 01001 的 PDF 第 301 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

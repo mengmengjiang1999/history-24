@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **123 / 81,713 页**，完成 0 / 241 册。累计校订 816 处，含自动校订。
+已逐页核对 **128 / 81,713 页**，完成 0 / 241 册。累计校订 817 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 121–123 页。据武丁祭成汤及祖庚立两段订正祖己三处、《高宗肜日》一处。
+最近一批为《史记》文件号 01001，PDF 第 124–128 页。《殷本纪》核至篇末，订正祖伊条孔安国注中的祖己。
 
-下一页为《史记》文件号 01001 的 PDF 第 124 页。
+下一页为《史记》文件号 01001 的 PDF 第 129 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -1,0 +1,271 @@
+{
+  "text_source": "https://github.com/sunjiaxin0609/history",
+  "text_commit": "3b9e4a723d65cb4f13c8dcf33192325e321e7c94",
+  "wyg_provider": "https://github.com/kanripo",
+  "books": [
+    {
+      "title": "史记",
+      "folder": "01-史记",
+      "volumes": 130,
+      "text_dir": "01史记",
+      "text_files": 130,
+      "wyg_title": "史記集解",
+      "wyg_repo": "KR2a0002",
+      "wyg_commit": "ed22ba62e35f1a86b049efd145416456305edb3e",
+      "wyg_files": 129
+    },
+    {
+      "title": "汉书",
+      "folder": "02-汉书",
+      "volumes": 100,
+      "text_dir": "02汉书",
+      "text_files": 120,
+      "wyg_title": "前漢書",
+      "wyg_repo": "KR2a0007",
+      "wyg_commit": "68795df7a89a067b6833eff979773f98c0031456",
+      "wyg_files": 102
+    },
+    {
+      "title": "后汉书",
+      "folder": "03-后汉书",
+      "volumes": 120,
+      "text_dir": "03后汉书",
+      "text_files": 130,
+      "wyg_title": "後漢書",
+      "wyg_repo": "KR2a0009",
+      "wyg_commit": "70b18eea416ce460b0fa7551b98c6c297df8710e",
+      "wyg_files": 125
+    },
+    {
+      "title": "三国志",
+      "folder": "04-三国志",
+      "volumes": 65,
+      "text_dir": "04三国志",
+      "text_files": 66,
+      "wyg_title": "三國志",
+      "wyg_repo": "KR2a0012",
+      "wyg_commit": "3091efa84f2e555536999fad18203a7e474ffe48",
+      "wyg_files": 31
+    },
+    {
+      "title": "晋书",
+      "folder": "05-晋书",
+      "volumes": 130,
+      "text_dir": "05晋书",
+      "text_files": 130,
+      "wyg_title": "晉書",
+      "wyg_repo": "KR2a0015",
+      "wyg_commit": "e981341a9cad788ea6a9748f9b5a6f0187b019d7",
+      "wyg_files": 34
+    },
+    {
+      "title": "宋书",
+      "folder": "06-宋书",
+      "volumes": 100,
+      "text_dir": "06宋书",
+      "text_files": 100,
+      "wyg_title": "宋書",
+      "wyg_repo": "KR2a0016",
+      "wyg_commit": "ce8833ed5c90e2b454b885d430efe0a533bb09de",
+      "wyg_files": 102
+    },
+    {
+      "title": "南齐书",
+      "folder": "07-南齐书",
+      "volumes": 59,
+      "text_dir": "07南齐书",
+      "text_files": 60,
+      "wyg_title": "南齊書",
+      "wyg_repo": "KR2a0017",
+      "wyg_commit": "396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd",
+      "wyg_files": 61
+    },
+    {
+      "title": "梁书",
+      "folder": "08-梁书",
+      "volumes": 56,
+      "text_dir": "08梁书",
+      "text_files": 57,
+      "wyg_title": "梁書",
+      "wyg_repo": "KR2a0018",
+      "wyg_commit": "262b7a12155ae82b64fee33a29981853b9cecc6d",
+      "wyg_files": 58
+    },
+    {
+      "title": "陈书",
+      "folder": "09-陈书",
+      "volumes": 36,
+      "text_dir": "09陈书",
+      "text_files": 36,
+      "wyg_title": "陳書",
+      "wyg_repo": "KR2a0019",
+      "wyg_commit": "1650671d25dbcc71cefeae413e82eaefadd6ac0b",
+      "wyg_files": 37
+    },
+    {
+      "title": "魏书",
+      "folder": "10-魏书",
+      "volumes": 114,
+      "text_dir": "10魏书",
+      "text_files": 131,
+      "wyg_title": "魏書",
+      "wyg_repo": "KR2a0020",
+      "wyg_commit": "e4a3c06313c2cadc973863a6d141a1126395acdd",
+      "wyg_files": 116
+    },
+    {
+      "title": "北齐书",
+      "folder": "11-北齐书",
+      "volumes": 50,
+      "text_dir": "11北齐书",
+      "text_files": 50,
+      "wyg_title": "北齊書",
+      "wyg_repo": "KR2a0021",
+      "wyg_commit": "1949e6bd3f2a9eeacb638d403c03cf0266502112",
+      "wyg_files": 36
+    },
+    {
+      "title": "周书",
+      "folder": "12-周书",
+      "volumes": 50,
+      "text_dir": "12周书",
+      "text_files": 51,
+      "wyg_title": "周書",
+      "wyg_repo": "KR2a0022",
+      "wyg_commit": "6e29882c31de66dba2a2227ab0a183f101429eb0",
+      "wyg_files": 52
+    },
+    {
+      "title": "隋书",
+      "folder": "13-隋书",
+      "volumes": 85,
+      "text_dir": "13隋书",
+      "text_files": 86,
+      "wyg_title": "隋書",
+      "wyg_repo": "KR2a0023",
+      "wyg_commit": "e3ce1617e3b3cf43e9c209352dc29b317bf7f0b4",
+      "wyg_files": 50
+    },
+    {
+      "title": "南史",
+      "folder": "14-南史",
+      "volumes": 80,
+      "text_dir": "14南史",
+      "text_files": 80,
+      "wyg_title": "南史",
+      "wyg_repo": "KR2a0024",
+      "wyg_commit": "15943f2ff4e2595540c5e85281dbff373a31a3b5",
+      "wyg_files": 81
+    },
+    {
+      "title": "北史",
+      "folder": "15-北史",
+      "volumes": 100,
+      "text_dir": "15北史",
+      "text_files": 100,
+      "wyg_title": "北史",
+      "wyg_repo": "KR2a0025",
+      "wyg_commit": "a489d2ebc5cfe5c50759080eefb3f9e170192af3",
+      "wyg_files": 23
+    },
+    {
+      "title": "旧唐书",
+      "folder": "16-旧唐书",
+      "volumes": 200,
+      "text_dir": "16旧唐书",
+      "text_files": 215,
+      "wyg_title": "舊唐書",
+      "wyg_repo": "KR2a0026",
+      "wyg_commit": "dc4f47fc079394660f6565ea07401d76432a1177",
+      "wyg_files": 188
+    },
+    {
+      "title": "新唐书",
+      "folder": "17-新唐书",
+      "volumes": 225,
+      "text_dir": "17新唐书",
+      "text_files": 249,
+      "wyg_title": "新唐書",
+      "wyg_repo": "KR2a0027",
+      "wyg_commit": "9daa52ece5abf07b19fa3ba4a115e434c1a44e85",
+      "wyg_files": 76
+    },
+    {
+      "title": "旧五代史",
+      "folder": "18-旧五代史",
+      "volumes": 150,
+      "text_dir": "18旧五代史",
+      "text_files": 151,
+      "wyg_title": "舊五代史",
+      "wyg_repo": "KR2a0029",
+      "wyg_commit": "051f263753b774f73129731ce84373329b22d5db",
+      "wyg_files": 299
+    },
+    {
+      "title": "新五代史",
+      "folder": "19-新五代史",
+      "volumes": 74,
+      "text_dir": "19新五代史",
+      "text_files": 75,
+      "wyg_title": "新五代史",
+      "wyg_repo": "KR2a0030",
+      "wyg_commit": "a8a026608766655ef2584d1b9ce4792349f091e4",
+      "wyg_files": 75
+    },
+    {
+      "title": "宋史",
+      "folder": "20-宋史",
+      "volumes": 496,
+      "text_dir": "20宋史",
+      "text_files": 496,
+      "wyg_title": "宋史",
+      "wyg_repo": "KR2a0032",
+      "wyg_commit": "88e48e1179241f6e10d750357fcc0a866bd5f4b1",
+      "wyg_files": 497
+    },
+    {
+      "title": "辽史",
+      "folder": "21-辽史",
+      "volumes": 116,
+      "text_dir": "21辽史",
+      "text_files": 117,
+      "wyg_title": "遼史",
+      "wyg_repo": "KR2a0033",
+      "wyg_commit": "9d32ae0485e8747e81e954b34ba875d3d4b62b73",
+      "wyg_files": 116
+    },
+    {
+      "title": "金史",
+      "folder": "22-金史",
+      "volumes": 135,
+      "text_dir": "22金史",
+      "text_files": 137,
+      "wyg_title": "金史",
+      "wyg_repo": "KR2a0035",
+      "wyg_commit": "9929acf3344cc19f4f8792c5f5ca3053a11f241f",
+      "wyg_files": 136
+    },
+    {
+      "title": "元史",
+      "folder": "23-元史",
+      "volumes": 210,
+      "text_dir": "23元史",
+      "text_files": 212,
+      "wyg_title": "元史",
+      "wyg_repo": "KR2a0036",
+      "wyg_commit": "6ec254dddd2a037fd032c5374989773823cd3010",
+      "wyg_files": 211
+    },
+    {
+      "title": "明史",
+      "folder": "24-明史",
+      "volumes": 332,
+      "text_dir": "24明史",
+      "text_files": 333,
+      "wyg_title": "明史",
+      "wyg_repo": "KR2a0038",
+      "wyg_commit": "bf287705344fb88af1f58bc6d1f1c25f8b7d321b",
+      "wyg_files": 548
+    }
+  ]
+}

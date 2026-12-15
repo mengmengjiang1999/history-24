@@ -1,0 +1,5 @@
+# Preserve the exact bytes of upstream transcriptions, including their original whitespace.
+/*/text/*.md -text -whitespace linguist-vendored
+/*/wyg-cited/*.txt -text -whitespace linguist-vendored
+/*/wyg-text/* text eol=lf linguist-vendored
+/*/index.tsv text eol=lf

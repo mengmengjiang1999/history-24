@@ -1,0 +1,69 @@
+# 南齊書 · 文渊阁本
+
+[二十四史目录](../../README.md) · [Kanripo 及各书贡献者](https://github.com/kanripo/KR2a0017/tree/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+按源文件序号排列。点题名读纯文本，点序号查原始转录。题名取自转录，文件序号与卷次可能不同。
+
+| 源文件 | 题名 | 字数 |
+| --- | --- | ---: |
+| [000](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_000.txt) | [南齊書序](000_南齊書序.txt) | 2897 |
+| [001](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_001.txt) | [南齊書卷一](001_南齊書卷一.txt) | 10810 |
+| [002](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_002.txt) | [南齊書卷二](002_南齊書卷二.txt) | 3975 |
+| [003](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_003.txt) | [南齊書卷三](003_南齊書卷三.txt) | 8117 |
+| [004](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_004.txt) | [南齊書卷四](004_南齊書卷四.txt) | 2474 |
+| [005](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_005.txt) | [南齊書卷五](005_南齊書卷五.txt) | 1736 |
+| [006](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_006.txt) | [南齊書卷六](006_南齊書卷六.txt) | 4115 |
+| [007](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_007.txt) | [南齊書卷七](007_南齊書卷七.txt) | 4811 |
+| [008](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_008.txt) | [南齊書卷八](008_南齊書卷八.txt) | 1711 |
+| [009](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_009.txt) | [南齊書卷九](009_南齊書卷九.txt) | 15004 |
+| [010](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_010.txt) | [南齊書卷十](010_南齊書卷十.txt) | 3336 |
+| [011](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_011.txt) | [南齊書卷十一](011_南齊書卷十一.txt) | 8521 |
+| [012](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_012.txt) | [南齊書卷十二](012_南齊書卷十二.txt) | 6140 |
+| [013](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_013.txt) | [南齊書卷十三](013_南齊書卷十三.txt) | 5617 |
+| [014](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_014.txt) | [南齊書卷十四](014_南齊書卷十四.txt) | 6513 |
+| [015](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_015.txt) | [南齊書卷十五](015_南齊書卷十五.txt) | 4880 |
+| [016](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_016.txt) | [南齊書卷十六](016_南齊書卷十六.txt) | 5234 |
+| [017](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_017.txt) | [南齊書卷十七](017_南齊書卷十七.txt) | 5583 |
+| [018](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_018.txt) | [南齊書卷十八](018_南齊書卷十八.txt) | 5292 |
+| [019](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_019.txt) | [南齊書卷十九](019_南齊書卷十九.txt) | 5478 |
+| [020](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_020.txt) | [南齊書卷二十](020_南齊書卷二十.txt) | 2097 |
+| [021](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_021.txt) | [南齊書卷二十一](021_南齊書卷二十一.txt) | 2561 |
+| [022](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_022.txt) | [南齊書卷二十二](022_南齊書卷二十二.txt) | 6959 |
+| [023](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_023.txt) | [南齊書卷二十三](023_南齊書卷二十三.txt) | 6040 |
+| [024](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_024.txt) | [南齊書卷二十四](024_南齊書卷二十四.txt) | 4678 |
+| [025](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_025.txt) | [南齊書卷二十五](025_南齊書卷二十五.txt) | 7315 |
+| [026](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_026.txt) | [南齊書卷二十六](026_南齊書卷二十六.txt) | 7129 |
+| [027](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_027.txt) | [南齊書卷二十七](027_南齊書卷二十七.txt) | 6208 |
+| [028](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_028.txt) | [南齊書卷二十八](028_南齊書卷二十八.txt) | 6376 |
+| [029](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_029.txt) | [南齊書卷二十九](029_南齊書卷二十九.txt) | 5190 |
+| [030](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_030.txt) | [南齊書卷三十](030_南齊書卷三十.txt) | 4735 |
+| [031](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_031.txt) | [南齊書卷三十一](031_南齊書卷三十一.txt) | 2336 |
+| [032](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_032.txt) | [南齊書卷三十二](032_南齊書卷三十二.txt) | 3807 |
+| [033](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_033.txt) | [南齊書卷三十三](033_南齊書卷三十三.txt) | 5532 |
+| [034](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_034.txt) | [南齊書卷三十四](034_南齊書卷三十四.txt) | 4632 |
+| [035](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_035.txt) | [南齊書卷三十五](035_南齊書卷三十五.txt) | 3903 |
+| [036](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_036.txt) | [南齊書卷三十六](036_南齊書卷三十六.txt) | 3527 |
+| [037](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_037.txt) | [南齊書卷三十七](037_南齊書卷三十七.txt) | 4505 |
+| [038](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_038.txt) | [南齊書卷三十八](038_南齊書卷三十八.txt) | 5849 |
+| [039](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_039.txt) | [南齊書卷三十九](039_南齊書卷三十九.txt) | 4411 |
+| [040](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_040.txt) | [南齊書卷四十](040_南齊書卷四十.txt) | 9719 |
+| [041](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_041.txt) | [南齊書卷四十一](041_南齊書卷四十一.txt) | 5511 |
+| [042](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_042.txt) | [南齊書卷四十二](042_南齊書卷四十二.txt) | 5205 |
+| [043](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_043.txt) | [南齊書卷四十三](043_南齊書卷四十三.txt) | 4145 |
+| [044](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_044.txt) | [南齊書卷四十四](044_南齊書卷四十四.txt) | 4464 |
+| [045](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_045.txt) | [南齊書卷四十五](045_南齊書卷四十五.txt) | 3513 |
+| [046](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_046.txt) | [南齊書卷四十六](046_南齊書卷四十六.txt) | 5512 |
+| [047](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_047.txt) | [南齊書卷四十七](047_南齊書卷四十七.txt) | 4871 |
+| [048](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_048.txt) | [南齊書卷四十八](048_南齊書卷四十八.txt) | 4428 |
+| [049](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_049.txt) | [南齊書卷四十九](049_南齊書卷四十九.txt) | 4190 |
+| [050](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_050.txt) | [南齊書卷五十](050_南齊書卷五十.txt) | 1945 |
+| [051](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_051.txt) | [南齊書卷五十一](051_南齊書卷五十一.txt) | 7124 |
+| [052](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_052.txt) | [南齊書卷五十二](052_南齊書卷五十二.txt) | 7645 |
+| [053](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_053.txt) | [南齊書卷五十三](053_南齊書卷五十三.txt) | 3717 |
+| [054](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_054.txt) | [南齊書卷五十四](054_南齊書卷五十四.txt) | 8954 |
+| [055](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_055.txt) | [南齊書卷五十五](055_南齊書卷五十五.txt) | 4121 |
+| [056](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_056.txt) | [南齊書卷五十六](056_南齊書卷五十六.txt) | 3387 |
+| [057](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_057.txt) | [南齊書卷五十七](057_南齊書卷五十七.txt) | 8376 |
+| [058](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_058.txt) | [南齊書卷五十八](058_南齊書卷五十八.txt) | 4865 |
+| [059](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_059.txt) | [南齊書卷五十九](059_南齊書卷五十九.txt) | 4431 |
+| [060](https://github.com/kanripo/KR2a0017/blob/396ca3ffa7438a9ccf2f9dbcde2c70423ed6eefd/KR2a0017_060.txt) | [题名待核](060_题名待核.txt) | 389 |

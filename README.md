@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **78 / 81,713 页**，完成 0 / 241 册。累计校订 793 处，含自动校订。
+已逐页核对 **80 / 81,713 页**，完成 0 / 241 册。累计校订 798 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 77–78 页。核扬州三江、贡物诸注及荆州开篇。
+最近一批为《史记》文件号 01001，PDF 第 79–80 页。订正江汉朝宗注文，补荆州正文和注文所脱四个「箘」字。
 
-下一页为《史记》文件号 01001 的 PDF 第 79 页。
+下一页为《史记》文件号 01001 的 PDF 第 81 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

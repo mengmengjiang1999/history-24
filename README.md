@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **347 / 81,713 页**，完成 0 / 241 册。累计校订 944 处，含自动校订。
+已逐页核对 **349 / 81,713 页**，完成 0 / 241 册。累计校订 946 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 346–347 页。核广武对峙至外黄获赦，订武涉、睢阳及毋字。
+最近一批为《史记》文件号 01001，PDF 第 348–349 页。核汜水之战、鸿沟议和至固陵分地，订汜水与睢阳。
 
-下一页为《史记》文件号 01001 的 PDF 第 348 页。
+下一页为《史记》文件号 01001 的 PDF 第 350 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

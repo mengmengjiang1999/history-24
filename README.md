@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **406 / 81,713 页**，完成 1 / 241 册。累计校订 978 处，含自动校订。
+已逐页核对 **408 / 81,713 页**，完成 1 / 241 册。累计校订 978 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 47–48 页。核平城之围至未央宫置酒，补萧何答语“以”，订《关中记》引文。
+最近一批为《史记》文件号 01002，PDF 第 49–50 页。核未央宫祝寿、太上皇崩及陈狶反代至东垣城降。
 
-下一页为《史记》文件号 01002 的 PDF 第 49 页。
+下一页为《史记》文件号 01002 的 PDF 第 51 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

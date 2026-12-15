@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **270 / 81,713 页**，完成 0 / 241 册。累计校订 897 处，含自动校订。
+已逐页核对 **273 / 81,713 页**，完成 0 / 241 册。累计校订 899 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 268–270 页。核之罘东观刻辞、改腊嘉平及碣石刻辞，保留异文。
+最近一批为《史记》文件号 01001，PDF 第 271–273 页。核三十三、三十四年纪事及李斯奏议，订正偶语、城旦两条注文。
 
-下一页为《史记》文件号 01001 的 PDF 第 271 页。
+下一页为《史记》文件号 01001 的 PDF 第 274 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

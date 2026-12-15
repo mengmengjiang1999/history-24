@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **90 / 81,713 页**，完成 0 / 241 册。累计校订 799 处，含自动校订。
+已逐页核对 **93 / 81,713 页**，完成 0 / 241 册。累计校订 801 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 89–90 页。据黑水条孔安国注订正「北北而南」为「自北而南」。
+最近一批为《史记》文件号 01001，PDF 第 91–93 页。核道九川余注至五服正文，订正醴陵县和六府两处注文。
 
-下一页为《史记》文件号 01001 的 PDF 第 91 页。
+下一页为《史记》文件号 01001 的 PDF 第 94 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

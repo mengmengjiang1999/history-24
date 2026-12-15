@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **66 / 81,713 页**，完成 0 / 241 册。累计校订 791 处，含自动校订。
+已逐页核对 **70 / 81,713 页**，完成 0 / 241 册。累计校订 792 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 61–66 页。《五帝本纪》核至篇末，订正繁体两处注文。
+最近一批为《史记》文件号 01001，PDF 第 67–70 页。核对《夏本纪》篇首至冀州，订正井间沟渠注文。
 
-下一页为《史记》文件号 01001 的 PDF 第 67 页。
+下一页为《史记》文件号 01001 的 PDF 第 71 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

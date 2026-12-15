@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **240 / 81,713 页**，完成 0 / 241 册。累计校订 887 处，含自动校订。
+已逐页核对 **243 / 81,713 页**，完成 0 / 241 册。累计校订 889 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 238–240 页。核完《秦本纪》卷末及空白页，下一页起核《秦始皇本纪》。
+最近一批为《史记》文件号 01001，PDF 第 241–243 页。核《秦始皇本纪》卷首至八年，订正徐广、文颖两条集解。
 
-下一页为《史记》文件号 01001 的 PDF 第 241 页。
+下一页为《史记》文件号 01001 的 PDF 第 244 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **442 / 81,713 页**，完成 1 / 241 册。累计校订 1,003 处，含自动校订。
+已逐页核对 **444 / 81,713 页**，完成 1 / 241 册。累计校订 1,004 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 83–84 页。核列侯增封、丞相更替及日食诏，订正张晏注及诏中“憪然”。
+最近一批为《史记》文件号 01002，PDF 第 85–86 页。核籍田、封诸王及除诽谤罪，补《汉书音义》脱字。
 
-下一页为《史记》文件号 01002 的 PDF 第 85 页。
+下一页为《史记》文件号 01002 的 PDF 第 87 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **140 / 81,713 页**，完成 0 / 241 册。累计校订 822 处，含自动校订。
+已逐页核对 **143 / 81,713 页**，完成 0 / 241 册。累计校订 823 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 138–140 页。核武王即位至牧野誓众，订正马融、郑玄两处注文。
+最近一批为《史记》文件号 01001，PDF 第 141–143 页。核牧野誓词末段至修社，删繁体毛叔郑名中重字。
 
-下一页为《史记》文件号 01001 的 PDF 第 141 页。
+下一页为《史记》文件号 01001 的 PDF 第 144 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **279 / 81,713 页**，完成 0 / 241 册。累计校订 904 处，含自动校订。
+已逐页核对 **282 / 81,713 页**，完成 0 / 241 册。累计校订 906 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 277–279 页。核三十六年陨石、滈池璧及会稽刻辞开篇，订正三处集解。
+最近一批为《史记》文件号 01001，PDF 第 280–282 页。核会稽刻辞末段至沙丘事，订正“男秉義程”及伏俨注。
 
-下一页为《史记》文件号 01001 的 PDF 第 280 页。
+下一页为《史记》文件号 01001 的 PDF 第 283 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

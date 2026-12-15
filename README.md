@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **394 / 81,713 页**，完成 1 / 241 册。累计校订 969 处，含自动校订。
+已逐页核对 **396 / 81,713 页**，完成 1 / 241 册。累计校订 971 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 35–36 页。核荥阳脱围至收复梁地，订繁体睢水、闻及引兵。
+最近一批为《史记》文件号 01002，PDF 第 37–38 页。核韩信破齐、曹咎兵败至广武对话，订两处睢阳。
 
-下一页为《史记》文件号 01002 的 PDF 第 37 页。
+下一页为《史记》文件号 01002 的 PDF 第 39 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

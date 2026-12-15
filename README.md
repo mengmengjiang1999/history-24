@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **108 / 81,713 页**，完成 0 / 241 册。累计校订 806 处，含自动校订。
+已逐页核对 **111 / 81,713 页**，完成 0 / 241 册。累计校订 806 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 106–108 页。《夏本纪》核至篇末，订正桀谥法及《夏小正》注文。
+最近一批为《史记》文件号 01001，PDF 第 109–111 页。核《殷本纪》篇首至汤征诸侯，登记亳都注文差异。
 
-下一页为《史记》文件号 01001 的 PDF 第 109 页。
+下一页为《史记》文件号 01001 的 PDF 第 112 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

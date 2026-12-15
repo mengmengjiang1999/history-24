@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **312 / 81,713 页**，完成 0 / 241 册。累计校订 920 处，含自动校订。
+已逐页核对 **315 / 81,713 页**，完成 0 / 241 册。累计校订 922 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 310–312 页。核完《秦始皇本纪》卷末评秦文字，订正徐广引《典引》一字。
+最近一批为《史记》文件号 01001，PDF 第 313–315 页。核《项羽本纪》卷首至吴中起兵，订正“得已”及栎阳县名。
 
-下一页为《史记》文件号 01001 的 PDF 第 313 页。
+下一页为《史记》文件号 01001 的 PDF 第 316 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

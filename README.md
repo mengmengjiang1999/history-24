@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **210 / 81,713 页**，完成 0 / 241 册。累计校订 863 处，含自动校订。
+已逐页核对 **213 / 81,713 页**，完成 0 / 241 册。累计校订 865 处，含自动校订。
 
-最近一批为《史记》文件号 01001，PDF 第 208–210 页。核重耳返晋至由余使秦，订正城濮之战“助楚”为“敗楚”。
+最近一批为《史记》文件号 01001，PDF 第 211–213 页。核由余降秦至康公卒，订正“良臣”和公子雍兄长称谓。
 
-下一页为《史记》文件号 01001 的 PDF 第 211 页。
+下一页为《史记》文件号 01001 的 PDF 第 214 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

@@ -3,11 +3,11 @@
 <!-- review:start -->
 ## 校对进度
 
-已逐页核对 **378 / 81,713 页**，完成 1 / 241 册。累计校订 958 处，含自动校订。
+已逐页核对 **380 / 81,713 页**，完成 1 / 241 册。累计校订 959 处，含自动校订。
 
-最近一批为《史记》文件号 01002，PDF 第 19–20 页。核沛公西进至轘辕，记录魏、秦校勘及郦食其异文。
+最近一批为《史记》文件号 01002，PDF 第 21–22 页。核轘辕地望及陈恢说降宛城，订文颖注颍川地名。
 
-下一页为《史记》文件号 01002 的 PDF 第 21 页。
+下一页为《史记》文件号 01002 的 PDF 第 23 页。
 
 [逐册进度](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/volumes.tsv) · [核对笔记](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/review.md) · [校订记录](https://github.com/mengmengjiang1999/lean-cn-history/blob/main/evidence/collation.tsv)
 <!-- review:end -->

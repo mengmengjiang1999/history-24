@@ -1,0 +1,7 @@
+# Tested with Python 3.9.6 on macOS arm64.
+numpy==2.0.2
+onnxruntime==1.19.2
+Pillow==11.3.0
+PyMuPDF==1.26.5
+rapidocr==3.10.1
+rapidocr-onnxruntime==1.4.4

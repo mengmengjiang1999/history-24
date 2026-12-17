@@ -1,6 +1,6 @@
-# 旧版繁体文本来源与许可
+# 已删除旧版文本的历史来源
 
-尚未替换的文渊阁繁体文本取自 [Kanripo 漢籍リポジトリ及各书贡献者](https://github.com/kanripo)的[正史类](https://github.com/kanripo/KR-Catalog/blob/master/KR/KR2a.txt)文渊阁本，已去除版面标记并整理文字，沿用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。表中来源链接指向各书导入时的版本。以下信息不适用于据点校本重新转录的部分。
+此前导入的文渊阁繁体文本取自 [Kanripo 漢籍リポジトリ及各书贡献者](https://github.com/kanripo)的[正史类](https://github.com/kanripo/KR-Catalog/blob/master/KR/KR2a.txt)文渊阁本，已去除版面标记并整理文字，沿用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。表中来源链接指向各书导入时的版本。这些旧文本已从当前工作树删除；下表仅记录 Git 历史中旧稿的来源，不作为现存正文的版本依据。点校本转录以各书 README 所列进度为准。
 
 | 书名 | 导入版本 |
 | --- | --- |

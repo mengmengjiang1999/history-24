@@ -1225,6 +1225,7 @@
 - **待核文件**：`history-24-north-qi/11-北边书/繁体/NNN_*.md` 与其简体对应（路径以仓库实际为准）；
 - **对照旧文本**：`history-24-work/.ref/NNN_*.md`；**工具**：`history-24-work/tools/`（`build/juanN_text/juanN_jiaokan` 可复算差异）；
 - **每卷页码**：见上文各卷小节（「第二册 PDF 第 X–Y 页」）与 `tools/build_juanNN.py` 的 `PAGES`。
+- **图像若已过期可重建**：`tools/ocr_page.py <册号> <页>`（300dpi 整页+layer）与 `tools/crop_ocr.py <册号> <页> --box 0,0,1,1 --dpi 600 --label full`（600dpi+OCR JSON），依赖 `tools/for_deepseek_v41_flash/requirements.txt`（建议 PIP_CACHE_DIR/TMPDIR 指向工作区内）。
 
 ### 三、方法
 

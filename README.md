@@ -56,6 +56,8 @@
 
 环境变量：`HISTORY24_VOL=<册号>`、`HISTORY24_OCR_OUT=/tmp/history24-ocr`、`PYTHONPYCACHEPREFIX=<工作区>/.pycache`。
 
+> **⚠️ /tmp 会被机器重启清空（2026-12-24 实测：全部 OCR 产物整目录丢失）**：开工前若发现本卷页界 OCR 缺失，先用 `ocr_page.py <册> <页…>` 按页界逐页恢复（每页数秒，10–30 页几分钟内完成），**无需全局重跑**；`v6_lines()` 自动优先读 `hi/`、缺失时回退 `<册>/pNNN/v6.txt`。裁决期发现 /tmp 中间件（diff/paras/jk_entries）丢失同理可按断点就地重跑，已定稿的 R_SET 在 `tools/` 内不受影响。另：/tmp 下 `*-600`、`06050`、`songshu*` 为**其他会话**产物，勿动。
+
 ## 2. 分工（主代理 / 子代理）
 
 - **子代理（逐卷流水线）**：只写 `tools/wjuanN*`、`/tmp/wjuanN_*`、`10-魏书/{繁,简}体/NNN_*.md`；**严禁任何 git、严禁改 README、严禁读图**；交卷只汇报不落库。

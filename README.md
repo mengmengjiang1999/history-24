@@ -9,7 +9,7 @@
 - [南齐书](07-南齐书/README.md)
 - [梁书](08-梁书/README.md)
 - [陈书](09-陈书/README.md)
-- [魏书](10-魏书/README.md)
+- [魏书](10-魏书/README.md) ✅ 转录完成
 - [北齐书](11-北齐书/README.md) ✅ 转录完成
 - [周书](12-周书/README.md) ✅ 转录完成
 - [隋书](13-隋书/README.md)
